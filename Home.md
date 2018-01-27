@@ -1,0 +1,4 @@
+# Chaddon Wiki
+Welcome to the Chaddon Wiki. These pages are primarily intended for Chaddon developers. 
+
+Please refer to the sidebar (on the right) for details on Project Structure, Contributing Guidelines, and Documentation.
