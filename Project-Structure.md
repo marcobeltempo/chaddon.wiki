@@ -1,26 +1,26 @@
 # Project Structure
-```
-/
-├───chrome_extension
-├───public
-│   ├───images
-│   ├───scripts
-│   │   ├───chat.js
-│   │   ├───chatroom.js
-│   │   ├───googleAuthentication.js
-│   └───stylesheets
-│       ├───login.css
-│       ├───style.css
-├───routes
-│   ├───index.js
-└───views│    ├───chatroom.html
-    ├───index.html
-    ├───login.html
-```
+* [/](#root)
+  * [chrome_extension](#chrome-extension)
+    * [content.js](#chrome_extension/content.js)
+  * [public](#public)
+    * [images](#public/images)
+    * [scripts](#public/scripts)
+      * [chat.js](#public/scripts/chat.js)
+      * [chatroom.js](#public/scripts/chatroom.js)
+      * [googleAuthentication.js](#public/scripts/googleAuthentication.js)
+    * [stylesheets](#stylesheets)
+      *  [login.css](#stylesheets/login.css)
+      *  [style.css](#stylesheets/style.css)
+  * [routes](#routes)
+    * [routes.js](#routes.js)
+    * [chat.js](#chat.js)
+  * [views](#views)
+  * [index.html](#views/index.html)
+  * [login.html](#views/login.html)    
+*  [app.js](#app.js)
 
-## root
-
-**/app.js**
+## /
+**app.js**
 
 ```js
 //[Deprecated] - sets the the dependencies being used 
@@ -81,9 +81,9 @@ socket.on('disconnect', function() {...}
 
 See [https://docs.npmjs.com/files/package.json](https://docs.npmjs.com/files/package.json) for more info.
 
-## /chrome_extension
+## /chrome_extension(#chrome-extension)
 
-**/chrome_extension/content.js**
+**/chrome_extension/content.js(#chrome_extension/content.js)**
 ```js
 //listener is fired on run time to check if the add on icon has been clicked. 
 //on click the "getURL" function parses the URL and prints it to the developer console.
