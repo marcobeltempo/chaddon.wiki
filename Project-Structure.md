@@ -1,6 +1,6 @@
 # Project Structure
 * [/](#root)
-  * [app.js](#app.js)
+  * [app.js](#appjs)
   * [chrome_extension](#chromeextension)
     * [content.js](#chrome_extensioncontent.js)
   * [public](#public)
