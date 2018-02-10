@@ -5,5 +5,4 @@
 * [Issue Tracking](https://github.com/marcobeltempo/chaddon/issues)
 
 ### Contributing
-* Submitting Bugs and Suggestions
-* Coding Organization 
+* (Comming Soon)
