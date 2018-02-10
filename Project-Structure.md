@@ -19,6 +19,8 @@
   * [login.html](#views/login.html)    
 *  [app.js](#app.js)
 
+---
+
 ## /
 **app.js**
 
@@ -94,18 +96,20 @@ chrome.runtime.onMessage.addListener(
 
 ## /public
 
-**public/images**
+### public/images
 
-**public/scripts**
+### public/scripts
 
-**public/stylesheets**
+### public/stylesheets
 
 ## /routes
-**/routes/index.js**
+
+### /routes/index.js
 
 ## /views
-**/views/chatroom.html**
 
-**/views/index.html**
+### /views/chatroom.html**
+
+### /views/index.html**
 
 **/views/login.html**
