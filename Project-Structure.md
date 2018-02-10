@@ -1,7 +1,8 @@
 # Project Structure
 * [/](#root)
-  * [chrome_extension](#chrome-extension)
-    * [content.js](#chrome_extension/content.js)
+  * [app.js](#app.js)
+  * [chrome_extension](#chromeextension)
+    * [content.js](#chrome_extensioncontent.js)
   * [public](#public)
     * [images](#publicimages)
     * [scripts](#publicscripts)
@@ -9,20 +10,19 @@
       * [chatroom.js](#publicscriptschatroom.js)
       * [googleAuthentication.js](#publicscriptsgoogleAuthentication.js)
     * [stylesheets](#stylesheets)
-      *  [login.css](#stylesheets/login.css)
-      *  [style.css](#stylesheets/style.css)
+      *  [login.css](#stylesheetslogin.css)
+      *  [style.css](#stylesheetsstyle.css)
   * [routes](#routes)
     * [routes.js](#routes.js)
     * [chat.js](#chat.js)
   * [views](#views)
-  * [index.html](#views/index.html)
-  * [login.html](#views/login.html)    
-*  [app.js](#app.js)
+  * [index.html](#viewsindex.html)
+  * [login.html](#viewslogin.html)    
 
 ---
 
 ## /
-**app.js**
+### app.js
 
 ```js
 //[Deprecated] - sets the the dependencies being used 
@@ -79,13 +79,12 @@ socket.on('message', function(msg) {...}
 socket.on('disconnect', function() {...}
 ```
 
-**/package.json**
+### /package.json
 
 See [https://docs.npmjs.com/files/package.json](https://docs.npmjs.com/files/package.json) for more info.
 
-## /chrome_extension(#chrome-extension)
-
-**/chrome_extension/content.js(#chrome_extension/content.js)**
+## /chrome_extension
+###/chrome_extension/content.js
 ```js
 //listener is fired on run time to check if the add on icon has been clicked. 
 //on click the "getURL" function parses the URL and prints it to the developer console.
@@ -93,23 +92,23 @@ chrome.runtime.onMessage.addListener(
     function getUrl (request, sender, sendResponse) { ... } )
 ```
 
-
 ## /public
 
 ### public/images
 
 ### public/scripts
+### public/scripts/chat.js
+### public/scripts/chatroom.js
+### public/scripts/googleAuthentication.js
 
 ### public/stylesheets
+### public/stylesheets/login.css
+### public/stylesheets/style.css
 
 ## /routes
-
-### /routes/index.js
+### routes/index.js
 
 ## /views
-
-### /views/chatroom.html**
-
-### /views/index.html**
-
-**/views/login.html**
+### views/chatroom.html
+### views/index.html
+### views/login.html
