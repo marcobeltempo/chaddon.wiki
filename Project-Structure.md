@@ -1,23 +1,23 @@
 # Project Structure
 * [/](#root)
   * [app.js](#appjs)
-  * [chrome_extension](#chromeextension)
-    * [content.js](#chrome_extensioncontent.js)
+  * [chrome_extension](#chrome_extension)
+    * [content.js](#chrome_extensioncontentjs)
   * [public](#public)
     * [images](#publicimages)
     * [scripts](#publicscripts)
-      * [chat.js](#publicscriptschat.js)
-      * [chatroom.js](#publicscriptschatroom.js)
-      * [googleAuthentication.js](#publicscriptsgoogleAuthentication.js)
+      * [chat.js](#publicscriptschatjs)
+      * [chatroom.js](#publicscriptschatroomjs)
+      * [googleAuthenticationjs](#publicscriptsgoogleAuthenticationjs)
     * [stylesheets](#stylesheets)
-      *  [login.css](#stylesheetslogin.css)
-      *  [style.css](#stylesheetsstyle.css)
+      *  [login.css](#stylesheetslogincss)
+      *  [style.css](#stylesheetsstylecss)
   * [routes](#routes)
-    * [routes.js](#routes.js)
-    * [chat.js](#chat.js)
+    * [routes.js](#routesjs)
+    * [chat.js](#chatjs)
   * [views](#views)
-  * [index.html](#viewsindex.html)
-  * [login.html](#viewslogin.html)    
+  * [index.html](#viewsindexhtml)
+  * [login.html](#viewsloginhtml)    
 
 ---
 
@@ -84,7 +84,7 @@ socket.on('disconnect', function() {...}
 See [https://docs.npmjs.com/files/package.json](https://docs.npmjs.com/files/package.json) for more info.
 
 ## /chrome_extension
-###/chrome_extension/content.js
+### chrome_extension/content.js
 ```js
 //listener is fired on run time to check if the add on icon has been clicked. 
 //on click the "getURL" function parses the URL and prints it to the developer console.
