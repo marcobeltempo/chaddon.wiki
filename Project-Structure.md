@@ -8,7 +8,7 @@
     * [scripts](#publicscripts)
       * [chat.js](#publicscriptschatjs)
       * [chatroom.js](#publicscriptschatroomjs)
-      * [googleAuthenticationjs](#publicscriptsgoogleAuthenticationjs)
+      * [googleAuthentication.js](#publicscriptsgoogleAuthenticationjs)
     * [stylesheets](#stylesheets)
       *  [login.css](#stylesheetslogincss)
       *  [style.css](#stylesheetsstylecss)
