@@ -3,11 +3,11 @@
   * [chrome_extension](#chrome-extension)
     * [content.js](#chrome_extension/content.js)
   * [public](#public)
-    * [images](#public/images)
-    * [scripts](#public/scripts)
-      * [chat.js](#public/scripts/chat.js)
-      * [chatroom.js](#public/scripts/chatroom.js)
-      * [googleAuthentication.js](#public/scripts/googleAuthentication.js)
+    * [images](#publicimages)
+    * [scripts](#publicscripts)
+      * [chat.js](#publicscriptschat.js)
+      * [chatroom.js](#publicscriptschatroom.js)
+      * [googleAuthentication.js](#publicscriptsgoogleAuthentication.js)
     * [stylesheets](#stylesheets)
       *  [login.css](#stylesheets/login.css)
       *  [style.css](#stylesheets/style.css)
@@ -96,7 +96,7 @@ chrome.runtime.onMessage.addListener(
 
 ## /public
 
-## public/images
+### public/images
 
 ### public/scripts
 
