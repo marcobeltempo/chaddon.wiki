@@ -79,7 +79,7 @@ socket.on('message', function(msg) {...}
 //removes the user from the chatroom/ user list once they leave a chatroom
 socket.on('disconnect', function() {...}
 ```
-[Back to Top](#projectstructure)
+[Back to Top](#project-structure)
 
 ***
 
@@ -87,7 +87,7 @@ socket.on('disconnect', function() {...}
 
 See [https://docs.npmjs.com/files/package.json](https://docs.npmjs.com/files/package.json) for more info.
 
-[Back to Top](#projectstructure)
+[Back to Top](#project-structure)
 
 ## /chrome_extension
 ### chrome_extension/content.js
@@ -97,31 +97,31 @@ See [https://docs.npmjs.com/files/package.json](https://docs.npmjs.com/files/pac
 chrome.runtime.onMessage.addListener(
     function getUrl (request, sender, sendResponse) { ... } )
 ```
-[Back to Top](#projectstructure)
+[Back to Top](#project-structure)
 
 ***
 
 ## /public
 
 ### public/images
-[Back to Top](#projectstructure)
+[Back to Top](#project-structure)
 
 ### public/scripts
 ### public/scripts/chat.js
 ### public/scripts/chatroom.js
 ### public/scripts/googleAuthentication.js
-[Back to Top](#projectstructure)
+[Back to Top](#project-structure)
 
 ### public/stylesheets
 ### public/stylesheets/login.css
 ### public/stylesheets/style.css
-[Back to Top](#projectstructure)
+[Back to Top](#project-structure)
 
 ***
 
 ## /routes
 ### routes/index.js
-[Back to Top](#projectstructure)
+[Back to Top](#project-structure)
 
 ***
 
