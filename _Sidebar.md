@@ -6,4 +6,4 @@
 * [Issue Tracking](https://github.com/marcobeltempo/chaddon/issues)
 
 ### Contributing
-* (Comming Soon)
+* (Coming Soon)
