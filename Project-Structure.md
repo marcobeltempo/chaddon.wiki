@@ -96,7 +96,7 @@ chrome.runtime.onMessage.addListener(
 
 ## /public
 
-### public/images
+## public/images
 
 ### public/scripts
 
