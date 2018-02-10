@@ -1,5 +1,5 @@
 # Project Structure
-* [/](#root)
+* [/chaddon](#chaddon)
   * [app.js](#appjs)
   * [chrome_extension](#chrome_extension)
     * [content.js](#chrome_extensioncontentjs)
@@ -8,7 +8,7 @@
     * [scripts](#publicscripts)
       * [chat.js](#publicscriptschatjs)
       * [chatroom.js](#publicscriptschatroomjs)
-      * [googleAuthentication.js](#publicscriptsgoogleAuthenticationjs)
+      * [googleAuthentication.js](#publicscriptsgoogleauthenticationjs)
     * [stylesheets](#stylesheets)
       *  [login.css](#stylesheetslogincss)
       *  [style.css](#stylesheetsstylecss)
@@ -19,9 +19,9 @@
   * [index.html](#viewsindexhtml)
   * [login.html](#viewsloginhtml)    
 
----
+***
 
-## /
+## /chaddon
 ### app.js
 
 ```js
@@ -78,10 +78,15 @@ socket.on('message', function(msg) {...}
 //removes the user from the chatroom/ user list once they leave a chatroom
 socket.on('disconnect', function() {...}
 ```
+[Back to Top](#projectstructure)
+
+***
 
 ### /package.json
 
 See [https://docs.npmjs.com/files/package.json](https://docs.npmjs.com/files/package.json) for more info.
+
+[Back to Top](#projectstructure)
 
 ## /chrome_extension
 ### chrome_extension/content.js
@@ -91,24 +96,38 @@ See [https://docs.npmjs.com/files/package.json](https://docs.npmjs.com/files/pac
 chrome.runtime.onMessage.addListener(
     function getUrl (request, sender, sendResponse) { ... } )
 ```
+[Back to Top](#projectstructure)
+
+***
 
 ## /public
 
 ### public/images
+[Back to Top](#projectstructure)
 
 ### public/scripts
 ### public/scripts/chat.js
 ### public/scripts/chatroom.js
 ### public/scripts/googleAuthentication.js
+[Back to Top](#projectstructure)
 
 ### public/stylesheets
 ### public/stylesheets/login.css
 ### public/stylesheets/style.css
+[Back to Top](#projectstructure)
+
+***
 
 ## /routes
 ### routes/index.js
+[Back to Top](#projectstructure)
+
+***
 
 ## /views
 ### views/chatroom.html
 ### views/index.html
 ### views/login.html
+[Back to Top](#projectstructure)
+
+***
