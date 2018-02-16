@@ -63,7 +63,7 @@ client.query('SELECT * FROM tbl_verified_user;', (err, res) => {
 5. On the **General** tab fill in the following:
    - **Name:** `Heroku Chaddon`
 
-6. Under the **Connection** tab fill in the following:
+6. Under the **Connection** tab:
    - **Host name/address:** `YOUR HEROKU HOST ADDRESS`
    - **Port:** 5432
    - **Maintenance database:** `YOUR HEROKU DATABASE NAME`
