@@ -26,7 +26,7 @@ PosgreSQL has been added to the devDependencies in `package.json`
 1. Command line: `npm install`
 
 ### Connection
-1. In the chaddon root, create a file named `.env`. This will store the connetion string so we're not hardcoding the credentials.
+1. In the chaddon root, create a file named `.env`. This will store the connection string so we're not hardcoding the credentials.
 2. In the `.env` file you just created add the following variable `DATABASE_URL=[INSERT YOUR POSTGRES/HEROKU CONNECTION STRING HERE`
   * Your connection string could be found within the **Data** section of your Heroku account. If you have any troubles locating it just as Marco.
 
