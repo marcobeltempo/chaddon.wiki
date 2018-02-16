@@ -59,7 +59,9 @@ client.query('SELECT * FROM tbl_verified_user;', (err, res) => {
 1. Download and install the latest version of [pgAdmin](https://www.pgadmin.org/download/)
 2. Launch pgAdmin
 3. Login to Heroku to [get your database credentials](https://data.heroku.com/datastores/)
-4. In pgAdmin under the **Browser** panel, right click on **Servers** > **Create** > **Server**
+4. In pgAdmin under the **Browser** panel:
+   - right click on **Servers** > **Create** > **Server**
+
 5. On the **General** tab fill in the following:
    - **Name:** `Heroku Chaddon`
 
