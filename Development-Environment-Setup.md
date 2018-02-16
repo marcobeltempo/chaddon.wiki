@@ -4,6 +4,7 @@ This guide will get you setup with Heroku and PostgreSQL on your local machine.
 * [PostgreSQL](#postgresql)
   * [Connection](#connection) 
   * [Prerequisites](#prerequisites)
+  * [pgAdmin](#pgadmin)
 
 ## Heroku
 
@@ -52,3 +53,30 @@ client.query('SELECT * FROM tbl_verified_user;', (err, res) => {
 });
 
 ```
+
+### pgAdmin
+
+1. Download and install the latest version of [pgAdmin](https://www.pgadmin.org/download/)
+2. Launch pgAdmin
+3. Login to Heroku to [get your database credentials](https://data.heroku.com/datastores/)
+4. In pgAdmin under the **Browser** panel, right click on **Servers** > **Create** > **Server**
+5. On the **General** tab fill in the following:
+   - **Name:** `Heroku Chaddon`
+
+6. Under the **Connection** tab fill in the following:
+   - **Host name/address:** `YOUR HEROKU HOST ADDRESS`
+   - **Port:** 5432
+   - **Maintenance database:** `YOUR HEROKU DATABASE NAME`
+   - **Username:** `YOUR HEROKU USER`
+
+7. Under the **SSL** tab:
+   - **SSL mode:** `Require`
+   - **SSL compression?:** `True`
+
+8. Under the **Advanced** tab"
+   - **DB restriction**: `YOUR HEROKU DATABASE NAME`
+
+8. Click Save
+
+
+
