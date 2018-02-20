@@ -3,29 +3,32 @@ This hierarchy is based on the chaddon's master branch. Please update as new fil
 ***
 
 [/chaddon](#chaddon)
-  * [app.js](#appjs)
-  * [chrome_extension](#chrome_extension)
-    * [content.js](#chrome_extensioncontentjs)
-  * [public](#public)
-    * [images](#publicimages)
-    * [scripts](#publicscripts)
-      * [chat.js](#publicscriptschatjs)
-      * [chatroom.js](#publicscriptschatroomjs)
-      * [googleAuthentication.js](#publicscriptsgoogleauthenticationjs)
-    * [stylesheets](#stylesheets)
-      *  [login.css](#stylesheetslogincss)
-      *  [style.css](#stylesheetsstylecss)
-  * [routes](#routes)
-    * [routes.js](#routesjs)
-    * [chat.js](#chatjs)
-  * [views](#views)
-    * [index.html](#viewsindexhtml)
-    * [login.html](#viewsloginhtml)    
+  * src/ 
+    * [chaddon.js](#srcchaddonjs)
+    * [chrome_extension](#chrome_extension)
+      * [content.js](#chrome_extensioncontentjs)
+    * [config](#srcconfig)
+      * [db.js](#srcconfigdbjs)
+      * [index.js](#srcconfigindex.js)
+    * [public](#srcpublic)
+      * [images](#srcpublicimages)
+      * [scripts](#srcpublicscripts)
+        * [chat.js](#srcpublicscriptschatjs)
+        * [chatroom.js](#srcpublicscriptschatroomjs)
+        * [googleAuthentication.js](#srcpublicscriptsgoogleauthenticationjs)
+      * [stylesheets](#srcpublicstylesheets)
+        *  [login.css](#srcpublicstylesheetslogincss)
+        *  [style.css](#srcpublicstylesheetsstylecss)
+    * [routers](#srcrouters)
+      * [index.js](#srcroutersindexjs)
+    * [views](#srcviews)
+      * [index.html](#srcviewsindexhtml)
+      * [login.html](#srcviewsloginhtml)    
 
 ***
 
-## /chaddon
-### app.js
+## /src
+### /src/chaddon.js
 
 ```js
 //[Deprecated] - sets the the dependencies being used 
@@ -114,35 +117,37 @@ chrome.runtime.onMessage.addListener(
 [Back to Top](#chaddon)
 
 ***
+## /src/config
+### db.js
+### index.js
+## /src/public
 
-## /public
-
-### public/images
+### /src/public/images
 [Back to Top](#chaddon)
 
-### public/scripts
-### public/scripts/chat.js
-### public/scripts/chatroom.js
-### public/scripts/googleAuthentication.js
+### /src/public/scripts
+### /src/public/scripts/chat.js
+### /src/public/scripts/chatroom.js
+### /src/public/scripts/googleAuthentication.js
 [Back to Top](#chaddon)
 
-### public/stylesheets
-### public/stylesheets/login.css
-### public/stylesheets/style.css
-[Back to Top](#chaddon)
-
-***
-
-## /routes
-### routes/index.js
+### /src/public/stylesheets
+### /src/public/stylesheets/login.css
+### /src/public/stylesheets/style.css
 [Back to Top](#chaddon)
 
 ***
 
-## /views
-### views/chatroom.html
-### views/index.html
-### views/login.html
+## /src/routers
+### /src/routers/index.js
+[Back to Top](#chaddon)
+
+***
+
+## /src/views
+### /src/views/chatroom.html
+### /src/views/index.html
+### /src/views/login.html
 [Back to Top](#chaddon)
 
 ***
