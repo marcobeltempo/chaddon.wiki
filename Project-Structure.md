@@ -95,7 +95,7 @@ socket.on('message', function(msg) {...}
 //removes the user from the chatroom/ user list once they leave a chatroom
 socket.on('disconnect', function() {...}
 ```
-[Back to Top](#chaddon)
+[Back to Top](#srcchaddon)
 
 ***
 
@@ -103,7 +103,7 @@ socket.on('disconnect', function() {...}
 
 See [https://docs.npmjs.com/files/package.json](https://docs.npmjs.com/files/package.json) for more info.
 
-[Back to Top](#chaddon)
+[Back to Top](#srcchaddon)
 
 ## /chrome_extension
 ### chrome_extension/content.js
@@ -114,7 +114,7 @@ See [https://docs.npmjs.com/files/package.json](https://docs.npmjs.com/files/pac
 chrome.runtime.onMessage.addListener(
     function getUrl (request, sender, sendResponse) { ... } )
 ```
-[Back to Top](#chaddon)
+[Back to Top](#srcchaddon)
 
 ***
 ## /src/config
@@ -123,7 +123,7 @@ chrome.runtime.onMessage.addListener(
 ## /src/public
 
 ### /src/public/images
-[Back to Top](#chaddon)
+[Back to Top](#srcchaddon)
 
 ### /src/public/scripts
 ### /src/public/scripts/chat.js
@@ -134,13 +134,13 @@ chrome.runtime.onMessage.addListener(
 ### /src/public/stylesheets
 ### /src/public/stylesheets/login.css
 ### /src/public/stylesheets/style.css
-[Back to Top](#chaddon)
+[Back to Top](#srcchaddon)
 
 ***
 
 ## /src/routers
 ### /src/routers/index.js
-[Back to Top](#chaddon)
+[Back to Top](#srcchaddon)
 
 ***
 
@@ -148,6 +148,6 @@ chrome.runtime.onMessage.addListener(
 ### /src/views/chatroom.html
 ### /src/views/index.html
 ### /src/views/login.html
-[Back to Top](#chaddon)
+[Back to Top](#srcchaddon)
 
 ***
