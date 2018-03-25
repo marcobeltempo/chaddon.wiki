@@ -1,3 +1,5 @@
+This page acts as a source of information towards the of development of Chaddon from v0.1.0 to v0.2.0
+
 ## DONE
 * Guest user login (with no DB storage or authentication)
 * Chartroom built using the chrome api to load on the front end  VS a loaded iFrame
